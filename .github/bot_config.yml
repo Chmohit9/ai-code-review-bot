@@ -1,0 +1,11 @@
+analysis:
+  run_on_pull_request: true
+  run_on_push: false
+
+checks:
+  static_analysis: true
+  security_scan: true
+  ai_review: true
+
+limits:
+  max_file_size: 5000
